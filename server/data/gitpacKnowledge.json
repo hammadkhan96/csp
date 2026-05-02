@@ -1,0 +1,207 @@
+[
+  {
+    "id": "accounting-outsourcing",
+    "title": "Accounting Outsourcing",
+    "category": "services",
+    "keywords": ["accounting", "outsourcing", "bookkeeping", "finance operations"],
+    "summary": "GitPac supports businesses with outsourced accounting and day-to-day finance process support.",
+    "details": [
+      "This service can help businesses manage recurring accounting activities with a structured external support model.",
+      "The scope can vary depending on the client requirement, operating model, and reporting needs.",
+      "For specific engagement planning, the relevant team should review the requirement directly."
+    ],
+    "guardrails": [
+      "Do not quote pricing or commercial terms.",
+      "Do not promise delivery timelines without team confirmation."
+    ],
+    "handoffWhen": [
+      "The caller asks for a proposal, pricing, or onboarding next steps.",
+      "The caller needs a tailored scope discussion."
+    ]
+  },
+  {
+    "id": "taxation-compliance",
+    "title": "Taxation and Compliance",
+    "category": "services",
+    "keywords": ["tax", "taxation", "compliance", "regulatory", "filing"],
+    "summary": "GitPac can assist with taxation and compliance-related support at a general service level.",
+    "details": [
+      "The team can guide on service areas related to tax and compliance support.",
+      "Exact tax positions, legal outcomes, and filing commitments should be confirmed by the relevant specialists.",
+      "If the requirement is client-specific, GitPac should record the request and arrange follow-up."
+    ],
+    "guardrails": [
+      "Do not provide final legal or tax advice.",
+      "Do not guarantee filing outcomes or approvals."
+    ],
+    "handoffWhen": [
+      "The caller needs case-specific tax guidance.",
+      "The caller is asking for jurisdiction-specific commitments."
+    ]
+  },
+  {
+    "id": "corporate-tax-consultancy",
+    "title": "Corporate Tax Consultancy",
+    "category": "services",
+    "keywords": ["corporate tax", "consultancy", "advisory", "tax planning"],
+    "summary": "GitPac can support corporate tax consultancy discussions at a high level and route detailed needs to the relevant team.",
+    "details": [
+      "This generally covers advisory-style support for business tax-related requirements.",
+      "Detailed recommendations depend on business context, operating geography, and supporting documentation."
+    ],
+    "guardrails": [
+      "Do not provide final tax advice on the call.",
+      "Do not commit to an exact deliverable scope without team review."
+    ],
+    "handoffWhen": [
+      "The caller wants a consultation or proposal.",
+      "The question requires detailed business-specific review."
+    ]
+  },
+  {
+    "id": "internal-auditing",
+    "title": "Internal Auditing",
+    "category": "services",
+    "keywords": ["audit", "internal audit", "controls", "review", "assurance"],
+    "summary": "GitPac offers internal auditing-related support and can route audit requirements to the appropriate team.",
+    "details": [
+      "This may include support around internal controls, process reviews, and internal audit planning discussions.",
+      "Actual audit scope and reporting approach should be confirmed through a formal follow-up process."
+    ],
+    "guardrails": [
+      "Do not guarantee audit conclusions.",
+      "Do not present draft conversations as formal assurance advice."
+    ],
+    "handoffWhen": [
+      "The caller requests an audit scope discussion.",
+      "The caller needs a formal audit proposal."
+    ]
+  },
+  {
+    "id": "business-setup-registration",
+    "title": "Business Setup and Registration",
+    "category": "services",
+    "keywords": ["business setup", "registration", "company setup", "incorporation"],
+    "summary": "GitPac can guide callers at a high level on business setup and registration-related services.",
+    "details": [
+      "The relevant team can discuss setup pathways, documentation expectations, and next-step consultation.",
+      "Requirements differ based on jurisdiction and business model."
+    ],
+    "guardrails": [
+      "Do not guarantee registration approval timelines.",
+      "Do not make legal commitments on incorporation outcomes."
+    ],
+    "handoffWhen": [
+      "The caller wants jurisdiction-specific setup advice.",
+      "The caller asks for pricing or formal engagement next steps."
+    ]
+  },
+  {
+    "id": "business-advisory",
+    "title": "Business Advisory",
+    "category": "services",
+    "keywords": ["advisory", "business advisory", "consulting", "strategy"],
+    "summary": "GitPac can support general business advisory inquiries and help connect callers with the relevant team.",
+    "details": [
+      "The conversation should stay at a high level unless a specialist follows up.",
+      "The best next step is usually to capture the requirement and arrange contact."
+    ],
+    "guardrails": [
+      "Do not present informal guidance as a final recommendation.",
+      "Do not commit to scope or outcomes prematurely."
+    ],
+    "handoffWhen": [
+      "The caller wants a discovery discussion.",
+      "The requirement needs specialist review."
+    ]
+  },
+  {
+    "id": "virtual-accounting",
+    "title": "Virtual Accounting",
+    "category": "services",
+    "keywords": ["virtual accounting", "remote accounting", "managed accounting"],
+    "summary": "GitPac can support businesses looking for virtual accounting and remote accounting service guidance.",
+    "details": [
+      "This can include discussions around remotely managed accounting support depending on client needs.",
+      "A detailed service fit discussion should be handled by the relevant team."
+    ],
+    "guardrails": [
+      "Do not guarantee resource models or staffing structures on the call.",
+      "Do not promise exact turnaround without confirmation."
+    ],
+    "handoffWhen": [
+      "The caller wants engagement details or a commercial discussion."
+    ]
+  },
+  {
+    "id": "systems-manual-audit",
+    "title": "Systems and Manual Audit",
+    "category": "services",
+    "keywords": ["systems audit", "manual audit", "process audit", "control audit"],
+    "summary": "GitPac can discuss systems and manual audit support at a high level and capture detailed requirements for follow-up.",
+    "details": [
+      "This may involve reviews of process controls, documentation, or operational practices.",
+      "Detailed assessment planning should be handled through follow-up by the relevant team."
+    ],
+    "guardrails": [
+      "Do not promise findings or certification outcomes.",
+      "Do not overstate coverage before scope review."
+    ],
+    "handoffWhen": [
+      "The caller needs a formal review discussion."
+    ]
+  },
+  {
+    "id": "project-consultancy",
+    "title": "Project Consultancy",
+    "category": "services",
+    "keywords": ["project consultancy", "project support", "consultancy", "engagement"],
+    "summary": "GitPac can support project consultancy inquiries and route more detailed requests for follow-up.",
+    "details": [
+      "The assistant should capture the project goal, business context, and the area of support needed.",
+      "Specific staffing, pricing, and timeline commitments should be handled separately."
+    ],
+    "guardrails": [
+      "Do not confirm delivery schedules.",
+      "Do not commit to project scope without review."
+    ],
+    "handoffWhen": [
+      "The caller wants next steps or a tailored proposal."
+    ]
+  },
+  {
+    "id": "accounts-training",
+    "title": "Accounts Training",
+    "category": "services",
+    "keywords": ["training", "accounts training", "finance training", "learning"],
+    "summary": "GitPac can help with general inquiries about accounts training support.",
+    "details": [
+      "The assistant should capture the area of interest, audience, and any broad training need.",
+      "Specific curriculum, pricing, and scheduling should be confirmed by the training team."
+    ],
+    "guardrails": [
+      "Do not promise course schedules or seat availability.",
+      "Do not quote pricing."
+    ],
+    "handoffWhen": [
+      "The caller wants course details, scheduling, or commercial next steps."
+    ]
+  },
+  {
+    "id": "office-presence",
+    "title": "Office and Contact Presence",
+    "category": "general",
+    "keywords": ["office", "location", "uae", "india", "contact", "presence"],
+    "summary": "GitPac has an office and business presence in the UAE and India.",
+    "details": [
+      "The assistant can mention that GitPac has presence in the UAE and India at a high level.",
+      "For exact office routing or contact handling, the assistant should offer to record the requirement and have the team connect."
+    ],
+    "guardrails": [
+      "Do not invent specific addresses, numbers, or branch claims unless they are separately configured."
+    ],
+    "handoffWhen": [
+      "The caller wants exact office contact details not available in the configured knowledge."
+    ]
+  }
+]

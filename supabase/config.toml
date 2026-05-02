@@ -1,0 +1,7 @@
+project_id = "slzmxunqaujqykvmvgvz"
+
+[functions.validate-request]
+verify_jwt = false
+
+[functions.create-jira-ticket]
+verify_jwt = false

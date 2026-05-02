@@ -1,0 +1,20 @@
+{
+  "name": "idenfo-portal-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js",
+    "migrate:requests": "node scripts/migrate-requests.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.22.1",
+    "helmet": "^8.1.0",
+    "multer": "^2.1.1"
+  }
+}
